@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price Shootout — Black Friday 2026: the same deal at every store</title>
+<meta name="description" content="Black Friday 2026 deals checked store by store. Same product, every price, best price wins — with an honest verdict on whether each deal is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">BLACK FRIDAY 2026 · CHECKED 28 NOV 2026</p>
+  <h1>Price Shootout</h1>
+  <p class="tagline">The same deal, checked at every store. Best price wins — and we say plainly when a “sale” isn’t one.</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section class="gap-section" aria-label="Where shopping around pays most">
+  <h2>Where shopping around pays most</h2>
+  <p class="section-sub">The five products with the biggest price gap between stores. Same product, different till.</p>
+  <ol class="gap-board" id="gap-board"></ol>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="control-row">
+    <label class="search-box">Search
+      <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “Dyson”…">
+    </label>
+    <label>Category
+      <select id="filter-category"><option value="all">All categories</option></select>
+    </label>
+    <label>Sort by
+      <select id="sort-by"></select>
+    </label>
+    <label class="check"><input id="under100" type="checkbox"> Under $100</label>
+  </div>
+  <div class="verdict-row" role="group" aria-label="Filter by verdict">
+    <button type="button" data-verdict="all" class="active">All deals</button>
+    <button type="button" data-verdict="true-low">★ True lows only</button>
+    <button type="button" data-verdict="real-deal">Real deals</button>
+    <button type="button" data-verdict="thin-cut">Thin cuts</button>
+    <span class="count" id="result-count"></span>
+  </div>
+</section>
+
+<main class="deals" id="deals"></main>
+<p class="empty" id="empty" hidden>No deals match those filters — loosen one and try again.</p>
+
+<section class="how">
+  <h2>How a shootout verdict is earned</h2>
+  <dl>
+    <div><dt><span class="verdict-badge true-low">TRUE LOW</span></dt><dd>A source calls it the lowest price ever, or it beats every other store by a wide gap.</dd></div>
+    <div><dt><span class="verdict-badge real-deal">REAL DEAL</span></dt><dd>A genuine cut — deep percentage, big dollar saving — with no record-low claim.</dd></div>
+    <div><dt><span class="verdict-badge thin-cut">THIN CUT</span></dt><dd>The discount is small, or every store charges the same. Buy it because you want it, not for the saving.</dd></div>
+  </dl>
+  <p>Every price was read on 28 November 2026 from a deals roundup that names the store, or from the store's own listing via that roundup. Each card names its sources. Store links go to the store's own search for the exact product — check the live price in your cart before you pay, because Black Friday prices move by the hour.</p>
+</section>
+
+<footer>
+  <p>Price Shootout · Black Friday 2026 · Built for the make.fun “Build the best real Black Friday deal finder” bounty.</p>
+  <p>Prices checked 28 Nov 2026. Not affiliated with Amazon, Best Buy, Walmart, Target, Costco, Apple or Paramount+.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
